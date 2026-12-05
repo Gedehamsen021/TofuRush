@@ -1,9 +1,9 @@
-# 🧊 TOFU RUSH
+# TOFU RUSH
 
 > Jogo de plataforma 2D de alta velocidade feito na **Unity 6** com **C#**.
 > Projeto da disciplina de Game Development (UniFECAF).
 
-![Tofu Rush](Docs/Capturas/menu.png)
+# Aluna - Samara Martins
 
 ## Sobre o jogo
 
@@ -128,4 +128,36 @@ Em cada fase, os objetos ficam organizados dentro de `Objetos`: `Coletaveis` (co
 - **Design, programação, níveis, pixel art e áudio**: desenvolvidos para este projeto.
 - **Fonte**: [Press Start 2P](https://fonts.google.com/specimen/Press+Start+2P), de CodeMan38, licença SIL Open Font License 1.1 (`Assets/Resources/Fontes/OFL.txt`)
 - **Engine**: Unity 6 · **Linguagem**: C#
-- Personagem inspirado no meme do "tofu durão" dos games, com design original. As mecânicas se inspiram em plataformas de momentum como *Pizza Tower* e *Sonic*.
+
+### Ferramentas
+
+| Ferramenta | Uso |
+|---|---|
+| [Unity 6](https://unity.com) (C#) | engine, física 2D, Tilemap, Animator e interface |
+| [Aseprite](https://www.aseprite.org) | pixel art, animações e tiles (arquivos em `ArteFonte/`) |
+| [Furnace](https://github.com/tildearrow/furnace) | trilha sonora chiptune |
+| Visual Studio / Rider | edição do código |
+| Git e GitHub | controle de versão |
+
+### Jogos que serviram de inspiração
+
+- **Pizza Tower** (Tour De Pizza, 2Mach, a fuga com tempo no fim e o ritmo das fases.
+- **Sonic the Hedgehog**: o momentum, a aceleração e a derrapagem.
+- **Celeste** (Maddy Makes Games, 2te time e jump buffer) e o pulo de parede.
+- **Super Mario Bros.**: a ideia de ensinar uma mecânica sem perigo antes de cobrar ela.
+
+### Referências de movimentação, game feel e câmera
+
+- PITTMAN, Kyle. *Math for Game Programmers: Building a Better Jump*. Palestra na GDC, 2016. (gravidade diferente na subida e na queda)
+- THORSON, Maddy. *Celeste & Forgivvel* em: https://maddythorson.medium.com/celeste-forgiveness-31e4a40399f1 (coyote time, jump buffer)
+- BROWN, Mark. *Why Does Celeste Feel So Good to Play?* Game Maker's Toolkit, YouTube, 2019.
+- BROWN, Mark. *How Cameras in Side-Scrollers Work*. Game Maker's Toolkit, YouTube, 2015.
+- JONASSON, Martin; PURHO, Petri. *Juice it or lose it*. Palestra, 2012. (efeitos de impacto)
+
+### Tutoriais e documentação
+
+- UNITY TECHNOLOGIES. *Unity Manual*. Disponível em: https://docs.unity3d.com/Manual
+- UNITY TECHNOLOGIES. *Unity Learn* e o curso *Ruby's Adventure: 2D Beginner*. Disponível em: https://
+learn.unity.com
+- BRACKEYS. *2D Movement in Unity (Tutorial)*. YouTube, 2018. Disponível em: https://www.youtube.com/@
+Brackeys
